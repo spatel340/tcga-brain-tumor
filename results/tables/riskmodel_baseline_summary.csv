@@ -1,0 +1,2 @@
+n_train,n_test,events_train,events_test,k_genes,use_age,cindex_train,cindex_test
+128,31,98,24,10,True,0.7790200591910555,0.6711956521739131

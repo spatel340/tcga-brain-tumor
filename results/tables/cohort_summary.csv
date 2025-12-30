@@ -1,0 +1,2 @@
+n_patients,n_events,n_censored,event_rate,median_OS_time_days
+160,0,160,0.0,347.0

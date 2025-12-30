@@ -1,0 +1,2 @@
+model,topN_variable_genes,l1_ratio,best_penalizer,use_age,n_selected_features,cindex_train,cindex_test
+elasticnet_cox,2000,0.8,0.3,True,889,0.7227885563959224,0.5543478260869565

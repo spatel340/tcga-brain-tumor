@@ -1,0 +1,2 @@
+model,n_genes,use_age,cindex_train,cindex_test
+sparse_top100_cox,100,True,0.8617231173955936,0.532608695652174
