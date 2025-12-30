@@ -72,7 +72,7 @@ Output:
 
 ---
 
-### 4️⃣ultivariate Risk Modeling (ElasticNet Cox)
+### ultivariate Risk Modeling (ElasticNet Cox)
 
 * High-dimensional Cox model with ElasticNet regularization
 * Cross-validated penalizer selection
